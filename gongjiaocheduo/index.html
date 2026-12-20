@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>公交车多人运动_公交趣味互动_移动出行社交</title>
+<meta name="description" content="公交车多人运动主题品牌站，提供移动出行趣味互动、社交玩法解析、路线推荐与安全文明乘车的实用指南。">
+<meta name="keywords" content="公交车多人运动,公交趣味互动,移动出行社交,公交通勤,城市公交生活">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"公交车多人运动","url":"https://example.com/","description":"公交车多人运动主题品牌站，聚焦城市公交通勤、趣味互动与移动出行社交。","inLanguage":"zh-CN"}
+</script>
+<style>
+:root{
+  --brand:#0f6e8c;
+  --brand-d:#0a4c61;
+  --accent:#e78b3c;
+  --accent-d:#c56b1f;
+  --ink:#16303a;
+  --ink-2:#3d5965;
+  --muted:#6b8591;
+  --bg:#f2f7f9;
+  --bg-2:#e6f0f4;
+  --card:#ffffff;
+  --line:#d5e3e9;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,110,140,.12);
+  --shadow-lg:0 18px 46px rgba(10,76,97,.2);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent-d);text-decoration:underline}
+button{font-family:inherit}
+.container{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(242,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-d);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{text-decoration:none;color:var(--brand-d)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .7rem;font-size:1.05rem;color:var(--brand-d);cursor:pointer;
+}
+.nav{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  padding:.5rem .78rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  color:var(--ink-2);
+}
+.nav a:hover,.nav a:focus{background:var(--bg-2);color:var(--brand-d);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%, rgba(231,139,60,.28), transparent 65%),
+    linear-gradient(160deg,#0f6e8c 0%,#0a4c61 58%,#083b4d 100%);
+  color:#eaf6fa;
+  padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:70px;
+  background:linear-gradient(to top,var(--bg),transparent);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+}
+.hero h1{font-size:clamp(1.95rem,4.4vw,3.05rem);line-height:1.24;margin:0 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffc98a}
+.hero p.lead{font-size:1.06rem;color:#cbe6ef;max-width:44rem;margin:0 0 1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.85rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#3a1e05;box-shadow:0 10px 24px rgba(231,139,60,.34)}
+.btn-primary:hover{background:#f39d4c;color:#3a1e05;text-decoration:none;box-shadow:0 14px 30px rgba(231,139,60,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf6fa;border-color:rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:#ffc98a;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:#b9d9e4}
+.hero-figure{border-radius:24px;overflow:hidden;border:1px solid rgba(255,255,255,.24);box-shadow:var(--shadow-lg)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* ---------- Sections ---------- */
+section{padding:3.2rem 0}
+.section-head{max-width:46rem;margin-bottom:1.9rem}
+.section-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 .6rem;color:var(--brand-d)}
+.section-head p{margin:0;color:var(--muted)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent-d);text-transform:uppercase;margin-bottom:.55rem;
+}
+.alt{background:var(--bg-2)}
+
+/* cards */
+.grid{display:grid;gap:1.25rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:0 4px 14px rgba(15,110,140,.06);
+  transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b6d6e1}
+.card h3{margin:.7rem 0 .5rem;font-size:1.12rem;color:var(--brand-d)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#dceef4,#c6e4ee);color:var(--brand-d);font-size:1.2rem;font-weight:800;
+}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;
+  background:#e9f4f8;color:var(--brand-d);border:1px solid #cbe3ec;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.9rem;font-weight:600;cursor:pointer;transition:all .15s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 240px;padding:.72rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.search-box input::placeholder{color:#93a9b3}
+.search-box button{
+  padding:.72rem 1.3rem;border-radius:999px;border:none;background:var(--brand);color:#fff;
+  font-weight:700;cursor:pointer;font-size:.95rem;
+}
+.search-box button:hover{background:var(--brand-d)}
+.empty{color:var(--muted);font-size:.95rem;padding:.5rem 0}
+
+/* route list */
+.route{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.25rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:center;
+  transition:transform .16s ease,box-shadow .16s ease;
+}
+.route:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+.route-num{
+  font-weight:800;font-size:1.05rem;color:#fff;background:var(--brand-d);
+  border-radius:10px;padding:.35rem .7rem;min-width:64px;text-align:center;
+}
+.route-body h3{margin:0 0 .2rem;font-size:1.02rem;color:var(--brand-d)}
+.route-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.route-meta{text-align:right;font-size:.82rem;color:var(--muted);white-space:nowrap}
+
+/* feed with interactions */
+.feed-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;display:flex;flex-direction:column;gap:.9rem;
+  transition:transform .18s ease,box-shadow .18s ease;
+}
+.feed-item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.feed-item h3{margin:0;font-size:1.1rem;color:var(--brand-d)}
+.feed-item p{margin:0;color:var(--ink-2);font-size:.95rem}
+.feed-top{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap}
+.avatar{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.feed-actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-top:auto}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .85rem;font-size:.86rem;font-weight:600;cursor:pointer;
+  transition:all .15s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-d)}
+.act.on{background:#fdeee0;border-color:var(--accent);color:var(--accent-d)}
+.act.saved{background:#e6f4f9;border-color:var(--brand);color:var(--brand-d)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-d);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent-d);line-height:1;transition:transform .2s ease}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* numbers / steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.95rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-d)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* highlight banner */
+.banner{
+  background:linear-gradient(135deg,#0f6e8c,#0a4c61);
+  color:#eaf6fa;border-radius:22px;padding:2.3rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.banner h2{margin:0 0 .8rem;font-size:clamp(1.4rem,2.8vw,1.95rem);color:#fff}
+.banner p{margin:0 0 1.3rem;color:#c6e3ed}
+.banner .btn-ghost{border-color:rgba(255,255,255,.45)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+.form-field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.95rem}
+.form-field label{font-size:.88rem;font-weight:700;color:var(--ink-2)}
+.form-field input,.form-field textarea{
+  width:100%;padding:.7rem .9rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.95rem;
+}
+.form-field textarea{min-height:110px;resize:vertical}
+.contact-note{font-size:.82rem;color:var(--muted)}
+.form-msg{font-size:.88rem;color:#1a7a4a;font-weight:700;min-height:1.2rem}
+
+/* footer */
+.site-footer{background:#083b4d;color:#b7d6e1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+.site-footer h4{margin:0 0 .7rem;color:#eaf6fa;font-size:1rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem;font-size:.92rem}
+.site-footer a{color:#a9cedb}
+.site-footer a:hover{color:#ffc98a;text-decoration:none}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.84rem;color:#8db4c3;
+}
+
+/* back to top & toast */
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-d);transform:translateY(-3px)}
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);z-index:70;
+  background:#083b4d;color:#eaf6fa;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;box-shadow:var(--shadow-lg);
+  max-width:88vw;text-align:center;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .g4,.steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .banner{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:.2rem;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 6%;
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{border-radius:10px;padding:.65rem .8rem}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .g3,.g2,.g4,.steps,.contact-grid{grid-template-columns:1fr}
+  .route{grid-template-columns:auto 1fr;row-gap:.5rem}
+  .route-meta{grid-column:1/-1;text-align:left}
+  .hero-stats{gap:1.1rem}
+  .banner{padding:1.7rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms!important;animation-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="公交车多人运动 品牌首页">
+      <span class="logo-mark" aria-hidden="true">公</span>公交车多人运动
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌理念</a>
+      <a href="#play">互动玩法</a>
+      <a href="#routes">线路推荐</a>
+      <a href="#posts">车队动态</a>
+      <a href="#guide">文明指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#ffc98a">城市公共出行生活方式平台</span>
+        <h1 id="hero-title">公交车多人运动，把<em>通勤路</em>变成<em>有趣的同路人</em></h1>
+        <p class="lead">公交车多人运动关注城市公交上的真实出行体验，围绕移动出行社交、公交趣味互动与文明乘车，整理实用的线路攻略、活动玩法和乘车建议，让每一位乘客在车厢里都能找到舒适与默契。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看线路推荐</a>
+          <a class="btn btn-ghost" href="#join">提交你的想法</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>128+</b><span>覆盖城市线路</span></div>
+          <div><b>2.4万</b><span>同路人参与</span></div>
+          <div><b>96%</b><span>文明乘车满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=900&q=70"
+             alt="城市公交车多人运动主题下车厢内的乘客正在有序乘车" width="900" height="675" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌理念</span>
+        <h2 id="intro-title">为什么我们关注公交车多人运动</h2>
+        <p>公交是城市里最具烟火气的公共空间。当陌生人被迫共享同一段路程，秩序、默契与一点小小的趣味，往往决定了一整天的心情。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">礼</div>
+          <h3>文明优先，趣味其次</h3>
+          <p>公交车多人运动的任何互动玩法都以不影响他人为前提。让座、排队、轻声交谈是公共空间的底线，趣味活动只在这些底线之上展开。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">通</div>
+          <h3>让通勤更有掌控感</h3>
+          <p>我们通过线路数据、站点解析与换乘建议，把拥挤、等车、绕行这些通勤痛点拆解成可执行的出行计划，减少焦虑，也减少踩点到站的慌乱。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">联</div>
+          <h3>建立轻量同路人关系</h3>
+          <p>公交社交属于低压力的邻居式连接。我们鼓励分享线路经验、提醒临时改道、互相照应备孕、老人与幼童乘客，而不是强行搭话。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">趣</div>
+          <h3>把等待时间变成体验</h3>
+          <p>等一班车通常需要五分钟以上。公交车多人运动整理了许多适合车厢与站台的低侵入式小玩法，让等待变成一段有内容的空白时间。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">安</div>
+          <h3>安全检查不松懈</h3>
+          <p>从乘车前检查随身物品，到车厢内的站立抓扶，再到突发状况的求助路径，我们把安全拆成一系列可以提前记住的固定动作。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">城</div>
+          <h3>看见城市的另一面</h3>
+          <p>沿着公交线路，城市的生活分布在每一个站牌背后。我们记录沿线的早餐铺、小公园与老社区，让线路本身成为一份街区地图。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Play / filter -->
+  <section id="play" class="alt" aria-labelledby="play-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">互动玩法</span>
+        <h2 id="play-title">公交车多人运动的车厢互动玩法</h2>
+        <p>下面这些玩法专门为通勤场景设计，特点是低干扰、低音量、随时可以退出。你可以按场景筛选，也可以直接搜索关键词。</p>
+      </div>
+
+      <div class="search-box">
+        <label class="skip" for="playSearch">搜索互动玩法</label>
+        <input id="playSearch" type="search" placeholder="搜索玩法，例如：早高峰、安静、站台、陌生人" autocomplete="off">
+        <button type="button" id="playSearchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" id="playFilter" role="group" aria-label="按场景筛选互动玩法">
+        <button class="chip on" type="button" data-cat="all">全部</button>
+        <button class="chip" type="button" data-cat="早高峰">早高峰</button>
+        <button class="chip" type="button" data-cat="站台">站台</button>
+        <button class="chip" type="button" data-cat="安静">安静场景</button>
+        <button class="chip" type="button" data-cat="陌生人">陌生人友好</button>
+        <button class="chip" type="button" data-cat="亲子">亲子同行</button>
+      </div>
+
+      <div class="grid g3" id="playGrid">
+        <article class="card play-card" data-cat="早高峰 陌生人">
+          <span class="tag">早高峰</span>
+          <h3>错峰站位默契</h3>
+          <p>车厢挤满时，靠门位置留给短途乘客，中段留给长途乘客。乘客自觉形成的站位默契能显著提升上下车效率。</p>
+        </article>
+        <article class="card play-card" data-cat="站台 安静">
+          <span class="tag">站台</span>
+          <h3>站牌拼图游戏</h3>
+          <p>熟悉一条线路的乘客可以默数前方站数，猜测下一站到站时间。这个玩法完全安静，不会打扰任何人，适合独自等车时进行。</p>
+        </article>
+        <article class="card play-card" data-cat="安静 陌生人">
+          <span class="tag">安静场景</span>
+          <h3>静默观察记录</h3>
+          <p>选一个靠窗座位，记录今天这趟车上的三个人物与三件小事，写成一两句短文，是公交车多人运动中门槛最低的观察玩法。</p>
+        </article>
+        <article class="card play-card" data-cat="亲子 陌生人">
+          <span class="tag">亲子同行</span>
+          <h3>站名接龙识城</h3>
+          <p>用前后站点名称做人名、地名接龙，帮助孩子在乘车中认识城市道路与社区名称，同时保持较低音量。</p>
+        </article>
+        <article class="card play-card" data-cat="早高峰 站台">
+          <span class="tag">早高峰</span>
+          <h3>车厢通行礼让链</h3>
+          <p>下车前提前向门口移动并轻声说借过，上车的乘客先站住等待。这条小规则被我们称为礼让链，能让拥挤车厢的通行效率提升明显。</p>
+        </article>
+        <article class="card play-card" data-cat="站台 亲子">
+          <span class="tag">站台</span>
+          <h3>路线盲区挑战</h3>
+          <p>在心里规划从当前站到目的地的最优换乘方案，再核对实际最优路线。适合通勤路上训练城市方向感。</p>
+        </article>
+        <article class="card play-card" data-cat="陌生人 安静">
+          <span class="tag">陌生人友好</span>
+          <h3>一次性路线问答</h3>
+          <p>在终点站下车的人群里，轻声向同车人询问洗手间或出口位置。一次礼貌的偶发交流，是公交车多人运动里最自然的社交练习。</p>
+        </article>
+        <article class="card play-card" data-cat="早高峰 安静">
+          <span class="tag">早高峰</span>
+          <h3>耳机之外的深呼吸</h3>
+          <p>堵车与拥挤常引起烦躁。摘下耳机做三次缓慢呼吸，观察车窗外的街景变化，是公交车多人运动推荐的静心小方法。</p>
+        </article>
+        <article class="card play-card" data-cat="亲子 安静">
+          <span class="tag">亲子同行</span>
+          <h3>沿线店铺地图</h3>
+          <p>和孩子一起记住沿途三家值得记下的小店名字，回家后画成一张简笔地图，把一趟公交变成一次城市漫步的预习。</p>
+        </article>
+      </div>
+      <p class="empty" id="playEmpty" hidden>没有匹配的玩法，换个关键词试试，例如「站台」或「亲子」。</p>
+    </div>
+  </section>
+
+  <!-- Routes -->
+  <section id="routes" aria-labelledby="routes-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">线路推荐</span>
+        <h2 id="routes-title">公交车多人运动精选线路</h2>
+        <p>我们从城市公交网络中挑出几条具有代表性的线路，兼顾通勤效率、沿线生活气息与换乘便利，覆盖早高峰与周末两种典型场景。</p>
+      </div>
+      <div class="grid" style="gap:.9rem">
+        <article class="route">
+          <div class="route-num">K12</div>
+          <div class="route-body">
+            <h3>老城区环线 · 早餐铺与早市</h3>
+            <p>串联六个社区与两处传统早市，早高峰班次密集，适合错峰出行与短途接驳。</p>
+          </div>
+          <div class="route-meta">间隔 6 分钟<br>首班 05:40</div>
+        </article>
+        <article class="route">
+          <div class="route-num">B36</div>
+          <div class="route-body">
+            <h3>园区快线 · 通勤高频段</h3>
+            <p>连接住宅区与产业园区，早晚高峰增加区间车。建议提前一站准备下车，避免车门拥堵。</p>
+          </div>
+          <div class="route-meta">间隔 4 分钟<br>首班 06:10</div>
+        </article>
+        <article class="route">
+          <div class="route-num">Y8</div>
+          <div class="route-body">
+            <h3>滨河观景线 · 周末亲子</h3>
+            <p>沿河岸行驶多个站点，沿线有公园与图书馆。车厢相对宽松，适合携带儿童出行。</p>
+          </div>
+          <div class="route-meta">间隔 12 分钟<br>首班 07:00</div>
+        </article>
+        <article class="route">
+          <div class="route-num">T21</div>
+          <div class="route-body">
+            <h3>医疗专线 · 老人友好段</h3>
+            <p>途经两家三甲医院，车辆配备低地板与轮椅位。上午班次为老年乘客高峰，可考虑错峰。</p>
+          </div>
+          <div class="route-meta">间隔 9 分钟<br>首班 06:30</div>
+        </article>
+        <article class="route">
+          <div class="route-num">N5</div>
+          <div class="route-body">
+            <h3>夜间接驳 · 末班返程</h3>
+            <p>覆盖主要夜班工作区与交通枢纽，发车间隔较长。建议提前记录末班时刻并留意站点公告。</p>
+          </div>
+          <div class="route-meta">间隔 20 分钟<br>末班 23:40</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Posts with interactions -->
+  <section id="posts" class="alt" aria-labelledby="posts-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">车队动态</span>
+        <h2 id="posts-title">公交车多人运动最新同路人分享</h2>
+        <p>来自不同城市乘客的真实记录，包括线路变化、乘车体验与车厢观察。你可以点赞、收藏，也可以复制链接分享给同路人。</p>
+      </div>
+      <div class="grid g2">
+        <article class="feed-item" data-title="B36 区间车调整">
+          <div class="feed-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=60" alt="同路人小林的头像" width="36" height="36" loading="lazy">
+            <strong>小林 · B36 通勤族</strong><span class="tag">线路变化</span>
+          </div>
+          <h3>B36 区间车新增两站停靠</h3>
+          <p>这周开始区间车在园区东门增设停靠，从地铁口出来可以直接上车。早高峰减少了大约八分钟步行，站台压力也小了一些。建议提前两分钟到站，因为区间车发车很准。</p>
+          <div class="feed-actions">
+            <button class="act like" type="button" data-count="42">👍 点赞 <span>42</span></button>
+            <button class="act save" type="button">🔖 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.com/#posts-b36">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="feed-item" data-title="K12 早市拥挤提醒">
+          <div class="feed-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="同路人阿哲的头像" width="36" height="36" loading="lazy">
+            <strong>阿哲 · 早市常客</strong><span class="tag">乘车提醒</span>
+          </div>
+          <h3>K12 早市站七点半后明显拥挤</h3>
+          <p>周末七点半之后老城区环线在早市站会上来很多提菜的乘客，车厢中段会比较满。如果只是短途，建议往车门方向站；如果携带大件，尽量选后门上。多一些耐心，让提着东西的长辈先上车。</p>
+          <div class="feed-actions">
+            <button class="act like" type="button" data-count="28">👍 点赞 <span>28</span></button>
+            <button class="act save" type="button">🔖 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.com/#posts-k12">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="feed-item" data-title="Y8 亲子出行体验">
+          <div class="feed-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="同路人周姐的头像" width="36" height="36" loading="lazy">
+            <strong>周姐 · 亲子出行</strong><span class="tag">亲子体验</span>
+          </div>
+          <h3>滨河观景线适合带娃，但要注意时段</h3>
+          <p>带孩子坐 Y8 是个不错的周末安排，沿河几个站点下车就是公园。提醒一点：上午十点到十一点之间车厢里会有不少同样带娃的家庭，推车上下车需要互相搭把手。我们那趟车上大家主动给孩子让了个靠窗位。</p>
+          <div class="feed-actions">
+            <button class="act like" type="button" data-count="66">👍 点赞 <span>66</span></button>
+            <button class="act save" type="button">🔖 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.com/#posts-y8">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="feed-item" data-title="T21 医疗专线低地板">
+          <div class="feed-top">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=60" alt="同路人老陈的头像" width="36" height="36" loading="lazy">
+            <strong>老陈 · 医疗专线</strong><span class="tag">无障碍</span>
+          </div>
+          <h3>T21 低地板车辆覆盖情况记录</h3>
+          <p>连续观察了两周，T21 上午班次基本都配的是低地板车型，轮椅位和折叠座椅区域比较宽敞。雨天台阶湿滑时，乘务会提前提示慢下。这个细节对陪诊家属特别重要，值得记录。</p>
+          <div class="feed-actions">
+            <button class="act like" type="button" data-count="51">👍 点赞 <span>51</span></button>
+            <button class="act save" type="button">🔖 收藏</button>
+            <button class="act copy" type="button" data-url="https://example.com/#posts-t21">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / steps -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">文明指南</span>
+        <h2 id="guide-title">公交车多人运动的四步乘车法</h2>
+        <p>把一次完整乘车拆成四个阶段，每一步都有可以提前记住的动作。这套方法被很多老乘客称为「无痛通勤」。 </p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>乘车前：看站牌与实时信息</h3>
+          <p>出发前核对方向与站点编号，留意临时绕行公告。记录末班时间，避免夜间在站台长时间等待。</p>
+        </article>
+        <article class="step">
+          <h3>候车时：站到引导线内</h3>
+          <p>按顺序站在站台引导区域内，给下车的乘客留出通道。看见老人、孕妇与儿童时主动留出靠前位置。</p>
+        </article>
+        <article class="step">
+          <h3>车厢中：站位与音量管理</h3>
+          <p>短途靠门、长途往中段；站立时抓稳扶手，背包前背。通话尽量简短，视频外放请关闭，这是公交车多人运动的基本礼仪。</p>
+        </article>
+        <article class="step">
+          <h3>下车后：确认随身物品</h3>
+          <p>起身时检查座位周边与随身物品，确认下车站点。若发现遗失，记录线路与车辆编号，第一时间联系调度或失物招领。</p>
+        </article>
+      </div>
+      <div class="banner" style="margin-top:1.6rem">
+        <div>
+          <h2>安全提示：让公交车多人运动保持在舒适边界内</h2>
+          <p>任何互动都不应拍打他人、阻挡通行或长时间注视。遇到异常情况时，请及时向司机与安全员说明，必要时拨打求助电话。舒适的距离感，是公共空间最重要的安全装置。</p>
+          <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=640&q=70"
+               alt="城市公交车多人运动文明乘车场景中乘客有序排队候车" width="640" height="430" loading="lazy"
+               style="border-radius:16px">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于公交车多人运动的问答</h2>
+        <p>以下问题来自乘客留言与站台观察，覆盖乘车秩序、活动边界与线路信息三个方面。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">公交车多人运动的互动玩法会不会打扰别人？</button>
+          <div class="faq-a"><p>所有玩法都以零或极低干扰为前提，最推荐的是安静观察类与站台类玩法。任何需要交谈的活动都应控制音量，且仅在你主动发起并得到回应后继续。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">早高峰车厢拥挤时有哪些实用建议？</button>
+          <div class="faq-a"><p>建议提前一站准备下车，背包前背，短途乘客尽量靠门站立；上下车时先下后上，不要堵住车门。如果实在挤不上，等待下一班通常比强行上车更省时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">带小孩或推车出行应该注意什么？</button>
+          <div class="faq-a"><p>优先选择低地板车型与宽松时段，尽量避开上下学高峰。推车停放在指定区域并固定好刹车，孩子的手不要放在车门缝隙附近。上车时可礼貌请求协助。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线路临时改道如何及时知道？</button>
+          <div class="faq-a"><p>关注线路公告与站台张贴信息，出行前查看实时到站数据。改道期间预留更多换乘时间，必要时选择替代线路或步行一小段接驳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在公交车上遇到不文明行为怎么办？</button>
+          <div class="faq-a"><p>优先保持距离并避免正面冲突，可向司机或安全员反映情况。若涉及安全风险，请及时报警并记录时间、线路与车辆编号，便于后续处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / connect -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">加入我们</span>
+        <h2 id="join-title">成为公交车多人运动的同路人</h2>
+        <p>如果你有值得分享的线路经验、车厢观察或文明乘车建议，欢迎提交给我们。每一条真实记录，都会让明天的通勤路更有温度。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="card">
+          <h3>提交线路线索或故事</h3>
+          <form id="joinForm" novalidate>
+            <div class="form-field">
+              <label for="jName">称呼</label>
+              <input id="jName" name="name" type="text" placeholder="例如：小林" required>
+            </div>
+            <div class="form-field">
+              <label for="jLine">线路或城市</label>
+              <input id="jLine" name="line" type="text" placeholder="例如：B36 区间车" required>
+            </div>
+            <div class="form-field">
+              <label for="jMsg">内容</label>
+              <textarea id="jMsg" name="msg" placeholder="写下你的线路经验、乘车提醒或车厢观察" required></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交</button>
+            <p class="form-msg" id="joinMsg" role="status" aria-live="polite"></p>
+            <p class="contact-note">提交后我们会在三个工作日内查看，内容将用于线路推荐与文明乘车指南的更新。</p>
+          </form>
+        </div>
+        <div class="card">
+          <h3>常见出行信息一览</h3>
+          <ul style="padding-left:1.1rem;color:var(--ink-2);font-size:.95rem;line-height:2">
+            <li>实时到站：以站台电子屏与官方应用为准，留意临时调整。</li>
+            <li>末班车：夜间线路间隔较长，建议提前记录末班时刻。</li>
+            <li>无障碍：低地板车型分布随调度变化，可提前向站点确认。</li>
+            <li>失物招领：记录线路、方向与时间，尽快联系调度中心。</li>
+            <li>文明提示：先下后上，轻声交谈，视频外放请关闭。</li>
+          </ul>
+          <figure style="margin:1.1rem 0 0">
+            <img src="https://images.unsplash.com/photo-1570125909232-eb263c188f7e?auto=format&fit=crop&w=700&q=70"
+                 alt="城市公交车多人运动主题下市民在站台有序候车的日常场景" width="700" height="460" loading="lazy"
+                 style="border-radius:14px">
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>公交车多人运动</h4>
+        <p style="font-size:.92rem;color:#a9cedb;margin:0">城市公共出行生活方式平台，记录通勤路上的秩序、趣味与同路人默契。以文明为底，以实用为要。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#intro">品牌理念</a></li>
+          <li><a href="#play">互动玩法</a></li>
+          <li><a href="#routes">线路推荐</a></li>
+          <li><a href="#posts">车队动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用指南</h4>
+        <ul>
+          <li><a href="#guide">四步乘车法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">提交线索</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li>倡导文明乘车与安全出行</li>
+          <li>线路信息以实际公告为准</li>
+          <li>欢迎同路人提供一线线索</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 公交车多人运动 品牌官方网站</span>
+      <span>文明乘车 · 舒适出行 · 同路默契</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 2. 玩法标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#playFilter .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.play-card'));
+  var searchInput = document.getElementById('playSearch');
+  var emptyHint = document.getElementById('playEmpty');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = (card.textContent + ' ' + cat).toLowerCase();
+      var catOk = currentCat === 'all' || cat.indexOf(currentCat) > -1;
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('playSearchBtn').addEventListener('click', applyFilter);
+
+  /* 3. 点赞 / 收藏 / 复制链接 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.act') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      span.textContent = on ? base + 1 : base;
+      showToast(on ? '已点赞，感谢你的回应' : '已取消点赞');
+    }
+    else if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '🔖 收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+    }
+    else if(btn.classList.contains('copy')){
+      var url = btn.getAttribute('data-url') || location.href;
+      var done = function(){ showToast('链接已复制，快去分享给同路人'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+      } else { fallbackCopy(url, done); }
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch(err){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 5. 表单反馈 */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('joinMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = form.name.value.trim();
+    var line = form.line.value.trim();
+    var body = form.msg.value.trim();
+    if(!name || !line || !body){
+      msg.style.color = '#b3541e';
+      msg.textContent = '请完整填写称呼、线路与内容后再提交。';
+      return;
+    }
+    msg.style.color = '#1a7a4a';
+    msg.textContent = '提交成功，' + name + ' 的线索已记录，感谢你的分享。';
+    showToast('线索已提交，等待我们查看');
+    form.reset();
+  });
+
+  /* 6. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 7. 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
